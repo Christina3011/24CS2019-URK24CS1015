@@ -6,3 +6,6 @@ Register Number: URK24CS1015
 Name: T Christina Tiffany
 Degree: B.Tech CSE
 Git operations: Commit, Push, Merge, and Pull Requests
+  
+## Feature Update  
+Added feature update section via feature-update branch. 
